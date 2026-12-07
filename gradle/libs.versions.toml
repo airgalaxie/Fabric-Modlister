@@ -1,7 +1,7 @@
 [versions]
 loom = "1.19-SNAPSHOT"
-minecraft = "26.4-rc-1" #snapshot-X, pre-x
-minecraft-runtime = "26.4-rc.1" #use Alpha.X, pre.x
+minecraft = "26.4-rc-2" #snapshot-X, pre-x
+minecraft-runtime = "26.4-rc.2" #use Alpha.X, pre.x
 fabric-loader = "0.20.1"
 mod = "1.1.264"
 java = "25"
